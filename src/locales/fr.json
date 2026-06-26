@@ -1,0 +1,100 @@
+{
+  "nav": {
+    "about": "À Propos",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "education": "Formation",
+    "contact": "Contact",
+    "downloadCV": "Télécharger CV"
+  },
+  "hero": {
+    "greeting": "Bonjour, je suis Yassine Taboudrarte 👋",
+    "tagline": "Je crée des expériences web modernes — des APIs performantes aux interfaces pixel-perfect.",
+    "viewWork": "Voir Mes Projets",
+    "downloadCV": "Télécharger CV",
+    "roles": ["Développeur Full-Stack", "Expert Laravel", "Développeur React"]
+  },
+  "about": {
+    "title": "À Propos de Moi",
+    "bio": "Développeur motivé, rigoureux et organisé, je suis capable de conduire efficacement des projets web et de résoudre rapidement les problèmes techniques. Adaptable et proactif, avec une forte capacité d'apprentissage, je représente un candidat fiable, engagé et orienté vers la qualité du travail.",
+    "stats": {
+      "projects": "Projets Réalisés",
+      "technologies": "Technologies Maîtrisées",
+      "years": "Années d'Apprentissage"
+    },
+    "fun": "🇲🇦 Fier membre de la communauté tech marocaine — je construis pour un impact local et mondial."
+  },
+  "skills": {
+    "title": "Compétences & Technologies",
+    "subtitle": "Un ensemble d'outils que j'utilise pour créer de superbes applications web.",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "tools": "Outils & DevOps",
+      "other": "APIs & Autres"
+    }
+  },
+  "projects": {
+    "title": "Projets Phares",
+    "subtitle": "Une sélection de travaux dont je suis fier.",
+    "filter": "Filtrer par tech :",
+    "all": "Tous",
+    "github": "GitHub",
+    "demo": "Démo Live",
+    "maqam": {
+      "title": "Maqam",
+      "description": "Une marketplace multi-vendeurs Laravel 11 pour l'artisanat marocain. Bilingue (FR/AR), couvre 12 régions, intègre la passerelle de paiement CMI et propose un système complet de gestion des artisans.",
+      "stack": ["Laravel 11", "Tailwind CSS", "AJAX", "MySQL", "CMI Payment"]
+    },
+    "parkease": {
+      "title": "ParkEase",
+      "description": "Une plateforme de gestion de parking PHP 8.1 avec accès multi-rôles (admin, agent, abonné). Gère la facturation TCPDF, les notifications PHPMailer et les tableaux de bord analytiques Chart.js.",
+      "stack": ["PHP 8.1", "MySQL", "Chart.js", "TCPDF", "PHPMailer"]
+    },
+    "gcsg": {
+      "title": "GCSG",
+      "description": "Un système intelligent de gestion des licences et du support développé avec Laravel 12. Propose un accès multi-rôles (Admin, Agent, Technicien), un système de tickets de support en file d'attente, la génération de factures PDF, l'import/export Excel et des permissions basées sur les rôles.",
+      "stack": ["Laravel 12", "PHP 8.2", "MySQL", "Tailwind CSS", "JavaScript", "Blade", "Git"]
+    },
+    "syndicate": {
+      "title": "Syndicate",
+      "description": "Une plateforme complète de gestion immobilière pour syndics résidentiels. Centralise l'administration des bâtiments, la gestion des résidents, les opérations financières et la communication avec un accès basé sur les rôles et un tableau de bord intuitif.",
+      "stack": ["Laravel", "PHP", "MySQL", "Tailwind CSS", "JavaScript", "AJAX", "Git"]
+    },
+    "influencerhub": {
+      "title": "InfluencerHub",
+      "description": "Une plateforme moderne de marketing d'influence connectant marques et créateurs de contenu. Propose la gestion de campagnes, profils d'influenceurs, messagerie, collaboration et un tableau de bord responsive.",
+      "stack": ["Laravel", "PHP", "MySQL", "Tailwind CSS", "JavaScript", "REST API", "Git", "React"]
+    }
+  },
+  "education": {
+    "title": "Formation",
+    "subtitle": "Mon parcours académique.",
+    "items": [
+      {
+        "degree": "Diplôme de Technicien Spécialisé en Développement Digital",
+        "school": "ISTA — Institut Spécialisé de Technologie Appliquée",
+        "location": "Mohammedia, Maroc",
+        "period": "2024 – 2026",
+        "description": "Diplômé d'un Diplôme de Technicien Spécialisé en Développement Digital, spécialisé en développement web Full-Stack. Réalisation de multiples projets concrets, notamment des systèmes de gestion d'entreprise, des plateformes e-commerce et des outils d'automatisation utilisant Laravel, React.js, PHP, MySQL, Python et les technologies web modernes.",
+        "current": false
+      }
+    ]
+  },
+  "contact": {
+    "title": "Me Contacter",
+    "subtitle": "Vous avez un projet en tête ou vous voulez juste dire bonjour ? Je serais ravi de vous entendre.",
+    "name": "Votre Nom",
+    "email": "Votre Email",
+    "message": "Votre Message",
+    "send": "Envoyer le Message",
+    "sending": "Envoi en cours...",
+    "success": "Message envoyé ! Je vous répondrai bientôt.",
+    "error": "Une erreur s'est produite. Veuillez réessayer.",
+    "location": "📍 Mohammedia, Maroc"
+  },
+  "footer": {
+    "made": "Fait avec ❤️ à Mohammedia",
+    "rights": "Tous droits réservés."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "education": "Education",
+    "contact": "Contact",
+    "downloadCV": "Download CV"
+  },
+  "hero": {
+    "greeting": "Hello, I'm Yassine Taboudrarte 👋",
+    "tagline": "I craft modern web experiences — from blazing-fast APIs to pixel-perfect interfaces.",
+    "viewWork": "View My Work",
+    "downloadCV": "Download CV",
+    "roles": ["Full-Stack Developer", "Laravel Expert", "React Developer"]
+  },
+  "about": {
+    "title": "About Me",
+    "bio": "Motivated, rigorous, and organized developer, capable of effectively leading web projects and solving technical problems quickly. Adaptable and proactive with a strong ability to learn, I am a reliable, committed candidate focused on delivering quality work.",
+    "stats": {
+      "projects": "Projects Built",
+      "technologies": "Technologies Mastered",
+      "years": "Years of Learning"
+    },
+    "fun": "🇲🇦 Proud member of the Moroccan tech community — building for local and global impact."
+  },
+  "skills": {
+    "title": "Skills & Technologies",
+    "subtitle": "A curated set of tools I use to build great web applications.",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "tools": "Tools & DevOps",
+      "other": "APIs & Other"
+    }
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "subtitle": "A selection of work I'm proud of.",
+    "filter": "Filter by tech:",
+    "all": "All",
+    "github": "GitHub",
+    "demo": "Live Demo",
+    "maqam": {
+      "title": "Maqam",
+      "description": "A multi-vendor Laravel 11 marketplace for Moroccan handicrafts. Bilingual (FR/AR), covers 12 regions, integrates CMI payment gateway, and features a full artisan management system.",
+      "stack": ["Laravel 11", "Tailwind CSS", "AJAX", "MySQL", "CMI Payment"]
+    },
+    "parkease": {
+      "title": "ParkEase",
+      "description": "A PHP 8.1 parking management platform with multi-role access (admin, agent, subscriber). Features TCPDF invoicing, PHPMailer notifications, and Chart.js analytics dashboards.",
+      "stack": ["PHP 8.1", "MySQL", "Chart.js", "TCPDF", "PHPMailer"]
+    },
+    "gcsg": {
+      "title": "GCSG",
+      "description": "A smart licence and support management system built with Laravel 12. Features multi-role access (Admin, Agent, Technician), queue-based support ticketing, PDF invoice generation, Excel import/export, and role-based permissions.",
+      "stack": ["Laravel 12", "PHP 8.2", "MySQL", "Tailwind CSS", "JavaScript", "Blade", "Git"]
+    },
+    "syndicate": {
+      "title": "Syndicate",
+      "description": "A comprehensive property management platform for residential syndicates that streamlines building administration, resident management, financial operations, and communication with role-based access and an intuitive dashboard.",
+      "stack": ["Laravel", "PHP", "MySQL", "Tailwind CSS", "JavaScript", "AJAX", "Git"]
+    },
+    "influencerhub": {
+      "title": "InfluencerHub",
+      "description": "A modern influencer marketing platform connecting brands with content creators. Features campaign management, influencer profiles, messaging, collaboration, and a responsive dashboard.",
+      "stack": ["Laravel", "PHP", "MySQL", "Tailwind CSS", "JavaScript", "REST API", "Git", "React"]
+    }
+  },
+  "education": {
+    "title": "Education",
+    "subtitle": "My academic journey so far.",
+    "items": [
+      {
+        "degree": "Specialized Technician Diploma in Digital Development",
+        "school": "ISTA — Institut Spécialisé de Technologie Appliquée",
+        "location": "Mohammedia, Morocco",
+        "period": "2024 – 2026",
+        "description": "Graduated with a Specialized Technician Diploma in Digital Development, specializing in Full-Stack Web Development. Successfully completed multiple real-world projects, including enterprise management systems, e-commerce platforms, and automation tools using Laravel, React.js, PHP, MySQL, Python, and modern web development technologies.",
+        "current": false
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Have a project in mind or just want to say hello? I'd love to hear from you.",
+    "name": "Your Name",
+    "email": "Your Email",
+    "message": "Your Message",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent! I'll get back to you soon.",
+    "error": "Something went wrong. Please try again.",
+    "location": "📍 Mohammedia, Morocco"
+  },
+  "footer": {
+    "made": "Made with ❤️ in Mohammedia",
+    "rights": "All rights reserved."
+  }
+}
